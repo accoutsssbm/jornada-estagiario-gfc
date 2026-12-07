@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "criadoEm": "2026-09-30T23:31:12.107Z",
- "atualizadoEm": "2026-12-07T15:07:05.015Z",
+ "atualizadoEm": "2026-12-07T15:07:11.202Z",
  "instrutor": {
   "nome": "Vitória Karoline",
   "pinHash": "b7541586f1ce3c49b52146c51d4ed123b005f26080195b6f6b04f96a13ca3bb0"
@@ -976,9 +976,9 @@
     "prazoOriginal": "2026-12-08",
     "liberado": false,
     "checklist": {
-     "0": true,
-     "1": true,
-     "2": true,
+     "0": false,
+     "1": false,
+     "2": false,
      "3": false
     },
     "dominio": "Executou com apoio",
@@ -992,6 +992,11 @@
  "questoesOff": {},
  "encontros": [],
  "log": [
+  {
+   "em": "2026-12-07T15:07:11.202Z",
+   "quem": "Julia Evelyn",
+   "acao": "checklist M04"
+  },
   {
    "em": "2026-12-07T15:07:05.015Z",
    "quem": "Julia Evelyn",
