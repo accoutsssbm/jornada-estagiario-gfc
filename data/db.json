@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "criadoEm": "2026-09-30T23:31:12.107Z",
- "atualizadoEm": "2026-12-07T11:47:46.374Z",
+ "atualizadoEm": "2026-12-07T12:33:07.662Z",
  "instrutor": {
   "nome": "Vitória Karoline",
   "pinHash": "b7541586f1ce3c49b52146c51d4ed123b005f26080195b6f6b04f96a13ca3bb0"
@@ -968,6 +968,17 @@
     "dominioValidado": "Executou sozinha",
     "notaTeste": 10,
     "aprovadoEm": "2026-10-15"
+   },
+   "M04": {
+    "status": "estudo",
+    "inicio": "2026-12-07",
+    "prazo": "2026-12-08",
+    "prazoOriginal": "2026-12-08",
+    "liberado": false,
+    "checklist": {},
+    "dominio": "Observou",
+    "anotacoes": "",
+    "tentativas": []
    }
   }
  },
@@ -976,6 +987,11 @@
  "questoesOff": {},
  "encontros": [],
  "log": [
+  {
+   "em": "2026-12-07T12:33:07.661Z",
+   "quem": "Julia Evelyn",
+   "acao": "iniciou M04"
+  },
   {
    "em": "2026-12-07T11:47:46.374Z",
    "quem": "Vitória Karoline",
