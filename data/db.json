@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "criadoEm": "2026-09-30T23:31:12.107Z",
- "atualizadoEm": "2026-10-29T17:37:21.153Z",
+ "atualizadoEm": "2026-12-07T11:47:46.374Z",
  "instrutor": {
   "nome": "Vitória Karoline",
   "pinHash": "b7541586f1ce3c49b52146c51d4ed123b005f26080195b6f6b04f96a13ca3bb0"
@@ -977,6 +977,11 @@
  "encontros": [],
  "log": [
   {
+   "em": "2026-12-07T11:47:46.374Z",
+   "quem": "Vitória Karoline",
+   "acao": "avaliou apresentação da Fase 1: 8,4"
+  },
+  {
    "em": "2026-10-29T17:37:21.153Z",
    "quem": "Julia Evelyn",
    "acao": "entregou a apresentação da Fase 1"
@@ -1777,7 +1782,7 @@
  "fases": {
   "emupk7xojynsqh": {
    "1": {
-    "status": "apresentacao",
+    "status": "aprovado",
     "prazoEntrega": "2026-10-19",
     "entregas": [
      {
@@ -1793,9 +1798,22 @@
       ],
       "link": "",
       "obs": "Apresentação realizada em 29/10/2026 - Contextualização Trilha GFC",
-      "status": "pendente"
+      "status": "avaliada",
+      "rubrica": {
+       "conteudo": 10,
+       "estrutura": 8,
+       "dominio": 7,
+       "impacto": 8
+      },
+      "nota": 8.399999999999999,
+      "aprovado": true,
+      "feedback": "Apresentação Ok",
+      "apresentadoEm": "2026-12-07",
+      "avaliadoEm": "2026-12-07T11:47:46.374Z"
      }
-    ]
+    ],
+    "notaIT": 8.399999999999999,
+    "aprovadoEm": "2026-12-07"
    }
   }
  }
