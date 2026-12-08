@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "criadoEm": "2026-09-30T23:31:12.107Z",
- "atualizadoEm": "2026-12-07T16:29:03.638Z",
+ "atualizadoEm": "2026-12-08T14:37:09.610Z",
  "instrutor": {
   "nome": "Vitória Karoline",
   "pinHash": "b7541586f1ce3c49b52146c51d4ed123b005f26080195b6f6b04f96a13ca3bb0"
@@ -970,7 +970,7 @@
     "aprovadoEm": "2026-10-15"
    },
    "M04": {
-    "status": "estudo",
+    "status": "avaliacao",
     "inicio": "2026-12-07",
     "prazo": "2026-12-08",
     "prazoOriginal": "2026-12-08",
@@ -983,7 +983,273 @@
     },
     "dominio": "Executou com apoio",
     "anotacoes": "A maneira como cada etapa possui um vínculo umas com as outras, que culmina na comparação à um elo. E o real significado de como funciona o Tracking dos componentes. ",
-    "tentativas": []
+    "tentativas": [
+     {
+      "id": "tmxesz9le2v3ct",
+      "n": 1,
+      "enviadoEm": "2026-12-08T14:37:09.610Z",
+      "questoes": [
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "Qual a ordem correta do ciclo mensal?",
+        "opcoes": [
+         "RMC → horímetros → trocas → ROM → indicadores",
+         "Forecast → RMC → trocas → horímetros",
+         "Trocas → estados e horímetros → forecast e 135% → ROM → indicadores → RMC",
+         "Indicadores → ROM → horímetros → trocas → RMC"
+        ],
+        "correta": 2,
+        "explicacao": "Dados base primeiro, análises e relatórios depois.",
+        "id": "M04q1",
+        "b": 1,
+        "e": "C"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "Qual destas tratativas vai por e-mail, e não por Teams?",
+        "opcoes": [
+         "Alerta de componente acima de 135%",
+         "Pedido rápido de saldo de estoque ao CSP",
+         "Aviso de movimentação sistêmica imediata",
+         "Confirmação de que o CSP já abriu o ciclo de reforma"
+        ],
+        "correta": 0,
+        "explicacao": "Alertas e solicitações formais = e-mail.",
+        "id": "M04q2",
+        "b": 1,
+        "e": "R"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "Com que antecedência máxima em relação ao fechamento a Engenharia extrai e solicita os horímetros aos CSPs?",
+        "opcoes": [
+         "Quinze dias",
+         "Um mês",
+         "Dois dias",
+         "Uma semana"
+        ],
+        "correta": 3,
+        "explicacao": "No máximo uma semana antes do fechamento.",
+        "id": "M04q3",
+        "b": 1,
+        "e": "R"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "Qual é a primeira etapa da linha do tempo de um equipamento no GFC?",
+        "opcoes": [
+         "Lançamento do forecast",
+         "Cadastro e configuração do equipamento, quando ele é entregue ao site",
+         "Calibração do ROM",
+         "Emissão do RMC"
+        ],
+        "correta": 1,
+        "explicacao": "Sem o equipamento cadastrado e configurado, nada mais pode ser registrado para ele.",
+        "id": "M04q4",
+        "b": 1,
+        "e": "P"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "Por que a conciliação de trocas precisa acontecer antes do lançamento do forecast?",
+        "opcoes": [
+         "Porque o forecast só abre depois do dia 15",
+         "Porque o CSP só trabalha em uma tarefa por vez",
+         "Porque a troca altera o ROM",
+         "Para não projetar reforma de um componente que já saiu da máquina"
+        ],
+        "correta": 3,
+        "explicacao": "Troca não conciliada mantém o componente antigo como instalado, e o forecast passa a valer para ele.",
+        "id": "M04q5",
+        "b": 2,
+        "e": "C"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "A calibração do ROM é feita depois de quais etapas?",
+        "opcoes": [
+         "Consolidação das trocas e das leituras de horímetro",
+         "Emissão do RMC",
+         "Lançamento do forecast pelo CSP",
+         "Cadastro de novos componentes"
+        ],
+        "correta": 0,
+        "explicacao": "O ROM usa o realizado dos últimos 4 meses; sem horas e trocas consolidadas, a média fica errada.",
+        "id": "M04q6",
+        "b": 1,
+        "e": "A"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "O que acontece se os indicadores do mês forem apurados antes de as trocas e os horímetros estarem consolidados?",
+        "opcoes": [
+         "Ficam mais precisos",
+         "Não mudam, porque não dependem desses dados",
+         "Mostram não conformidades e vencimentos que não existem na realidade",
+         "O GFC bloqueia a apuração"
+        ],
+        "correta": 2,
+        "explicacao": "Indicadores e RMC são a fotografia final e refletem qualquer etapa anterior incompleta.",
+        "id": "M04q7",
+        "b": 1,
+        "e": "A"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "Em que momento um componente entra no Forecast de Reforma?",
+        "opcoes": [
+         "Logo após o cadastro",
+         "Quando atinge 135% da vida útil",
+         "Quando atinge a janela de 180 dias antes do vencimento por vida útil estimada",
+         "Apenas quando o cliente pede"
+        ],
+        "correta": 2,
+        "explicacao": "A janela preventiva de 180 dias dispara o Forecast Comercial.",
+        "id": "M04q8",
+        "b": 1,
+        "e": "C"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "Qual é a regra de prazo que vale para todas as etapas do mês?",
+        "opcoes": [
+         "Tudo deve ser processado e consolidado dentro do mês de competência",
+         "Cada etapa pode ficar para o mês seguinte se houver justificativa",
+         "Só as trocas precisam ser feitas no mês",
+         "O prazo é definido por cada CSP"
+        ],
+        "correta": 0,
+        "explicacao": "Regra do Procedimento Padrão de Atualização Sistêmica.",
+        "id": "M04q9",
+        "b": 1,
+        "e": "C"
+       },
+       {
+        "tipo": "mc",
+        "peso": 1,
+        "enunciado": "Um forecast foi lançado para um comando final que, na verdade, foi trocado no mês passado e não foi conciliado. Em qual etapa nasceu o erro?",
+        "opcoes": [
+         "No lançamento do forecast",
+         "Na calibração do ROM",
+         "No cadastro do equipamento",
+         "Na conciliação de trocas"
+        ],
+        "correta": 3,
+        "explicacao": "O forecast está certo para o que o sistema conhece; o erro é a troca não registrada.",
+        "id": "M04q10",
+        "b": 3,
+        "e": "C"
+       },
+       {
+        "tipo": "aberta",
+        "peso": 3,
+        "enunciado": "Descreva a linha do tempo do GFC com suas palavras, do momento em que um equipamento chega ao site até o fechamento do mês. Para cada etapa, diga qual informação entra e qual sai.",
+        "esperado": "Cadastro do equipamento (entrega → equipamento configurado) → cadastro de componentes (série, vida, horímetro → componentes rastreáveis) → estados e horímetros (leitura do campo → horas reais) → trocas (histórico do CP → tracking) → reforma (OS → nova vida, estoque) → forecast (janela 180 → data prevista, Central Planning/CAT) → vida útil/135% (horas → auditoria e alerta) → ROM (4 meses → ritmo ajustado) → indicadores e RMC.",
+        "id": "M04q11",
+        "b": 4,
+        "e": "C"
+       },
+       {
+        "tipo": "aberta",
+        "peso": 2,
+        "enunciado": "Por que, no GFC, um erro raramente aparece na etapa onde foi cometido? Dê um exemplo.",
+        "esperado": "Porque as etapas seguintes calculam a partir dos dados anteriores. Ex.: data de entrega errada no cadastro aparece só meses depois como componente vencido, forecast antecipado ou não conformidade de vida útil.",
+        "id": "M04q12",
+        "b": 4,
+        "e": "C"
+       }
+      ],
+      "respostas": {
+       "M04q1": 2,
+       "M04q2": 0,
+       "M04q3": 0,
+       "M04q4": 1,
+       "M04q5": 3,
+       "M04q6": 0,
+       "M04q7": 2,
+       "M04q8": 2,
+       "M04q9": 0,
+       "M04q10": 3,
+       "M04q11": {
+        "texto": "Os processo do GFC atuam como um elo que dependem um do outro. O seu início se dá quando o equipamento é entregue ao site, e é importante o seu cadastro e inserção no GFC, instalação dos seus componentes obrigatórios e configuração inicial,  sendo necessário o documento de entrega técnica de cada máquina para cadastro, só então podemos ter a rastreabilidade desta máquina e seus componentes via plataforma. Seguindo para a etapa de cadastro de demais componentes, inserindo seu número de série, a vida em que ele se encontra, seu horímetro, data em que foi entregue e o seu estado, com esta etapa conseguimos mensurar a vida útil do componente. Em estados e horímetros, é solicitado aos CSPs o input do horímetro real do campo, a partir daí é possível identificar se o estado da máquina corresponde ao campo. Na quarta etapa, em troca de componentes, é de responsabilidade do Consultor de Performance informar o histórico, em seguida o GFC registra o componente que saiu e o que entrou, data da troca e o horímetro do componente, nesta etapa a informação fornecida é o tracking de cada componente, o que ajuda na calibração do ROM. Na etapa chamada ciclo de reforma, o componente é removido e tem sua reforma registrada, e então o componente volta para o estoque pronto para o próximo ciclo, nesta etapa temos a informação referente as suas reformas e vida atual do componente. Na sexta etapa, o forecast de reforma descreve o passo entre CSP e cliente para lançar um planejamento de reforma para o componente que entrou na janela de 180 dias antes do vencimento por vida útil estimada, e partir disso alimentar o Central Planning para análise da disponibilidade de peças em estoque, afim de solicitar pedidos antecipados de peças. Em vida útil e 135%, é importante o acompanhamento do % da vida útil e a ciência de que o componente entre 80% e 100% está prestes a vencer, com mais de 100% está vencido e a partir de 135% sem baixa devem ser auditados e alertados via e-mail. Na etapa de ROM, a calibração deve ser feita pela Engenharia somente após a consolidação das trocas e horímetros, por meio dos inputs é possível enxergar o ritmo mensal de horas que a máquina roda nos últimos 4 meses. Por meio do ROM conseguimos identificar o estado do equipamento. E então no fechamento das etapas, os indicadores e RMC se compara a uma fotografia final do cenário, a etapa mensura a conformidade do mês de competência e resulta na emissão do Report Mensal de Componente, com informações da gestão dos componentes, sua vida útil, parque reserva, planejamento de trocas e status.",
+        "link": ""
+       },
+       "M04q12": {
+        "texto": "Porque suas etapas estão interligadas e dependem umas das outras, o erro em uma etapa acarreta na não conformidade das etapas seguintes. Para exemplificar, durante a etapa de atualização e leitura do horímetro, caso ocorra um erro no input dessas horas, esta etapa afeta a a calibração do ROM da máquina, o que afeta a identificação do seu estado, o que também afeta a vida útil do equipamento.",
+        "link": ""
+       }
+      },
+      "notas": {
+       "M04q1": {
+        "nota": 1,
+        "auto": true
+       },
+       "M04q2": {
+        "nota": 1,
+        "auto": true
+       },
+       "M04q3": {
+        "nota": 0,
+        "auto": true
+       },
+       "M04q4": {
+        "nota": 1,
+        "auto": true
+       },
+       "M04q5": {
+        "nota": 1,
+        "auto": true
+       },
+       "M04q6": {
+        "nota": 1,
+        "auto": true
+       },
+       "M04q7": {
+        "nota": 1,
+        "auto": true
+       },
+       "M04q8": {
+        "nota": 1,
+        "auto": true
+       },
+       "M04q9": {
+        "nota": 1,
+        "auto": true
+       },
+       "M04q10": {
+        "nota": 1,
+        "auto": true
+       }
+      },
+      "relatorio": {
+       "processo": "Por meio da leitura com bastante atenção, tentando ao máximo enxergar a conexão entre os processos e se utilizando da escrita como forma de fixação.",
+       "dificuldades": "Conseguir replicar os conceitos de forma natural sem o material de apoio.",
+       "superacao": "A escrita ajudou bastante no processo e permitiu registrar como está o meu entendimento sobre o processo de forma macro.",
+       "horas": 3,
+       "confianca": 5,
+       "r1i": [
+        7,
+        4
+       ],
+       "r1": [
+        "AT",
+        "RE"
+       ],
+       "r2i": 2,
+       "r2": "TE"
+      },
+      "status": "pendente"
+     }
+    ]
    }
   }
  },
@@ -992,6 +1258,11 @@
  "questoesOff": {},
  "encontros": [],
  "log": [
+  {
+   "em": "2026-12-08T14:37:09.610Z",
+   "quem": "Julia Evelyn",
+   "acao": "enviou o teste de M04"
+  },
   {
    "em": "2026-12-07T16:29:03.638Z",
    "quem": "Julia Evelyn",
